@@ -1,0 +1,11 @@
+{
+    "java.project.referencedLibraries": [
+        "c:\\Users\\user\\Downloads\\cloudsim-4.0\\cloudsim-4.0\\jars\\cloudsim-4.0.jar",
+        "c:\\Users\\user\\Desktop\\M1 S2\\Cloud\\CloudSimSchedulingComparison\\lib\\cloudsim-4.0.jar",
+        "c:\\Users\\user\\Desktop\\M1 S2\\Cloud\\CloudSimSchedulingComparison\\lib\\cloudsim-examples-4.0.jar"
+    ],
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin"
+}
